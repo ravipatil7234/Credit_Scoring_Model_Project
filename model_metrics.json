@@ -1,0 +1,48 @@
+{
+    "selected_model": "Logistic Regression",
+    "selection_metric": "5-fold cross-validation ROC-AUC on training data",
+    "test_accuracy": 0.8333333333333334,
+    "test_precision": 0.6666666666666666,
+    "test_recall": 0.8888888888888888,
+    "test_f1_score": 0.7619047619047619,
+    "test_roc_auc": 0.9179894179894179,
+    "confusion_matrix_labels": [
+        "bad (0)",
+        "good (1)"
+    ],
+    "confusion_matrix": [
+        [
+            34,
+            8
+        ],
+        [
+            2,
+            16
+        ]
+    ],
+    "cross_validation_results": {
+        "Logistic Regression": {
+            "cross_validation_roc_auc_mean": 0.8788761565232154
+        },
+        "Decision Tree": {
+            "cross_validation_roc_auc_mean": 0.7343850267379679
+        },
+        "Random Forest": {
+            "cross_validation_roc_auc_mean": 0.8477183600713012
+        }
+    },
+    "target_encoding": {
+        "0": "bad",
+        "1": "good"
+    },
+    "feature_columns": [
+        "age",
+        "annual_income",
+        "loan_amount",
+        "loan_duration_months",
+        "employment_years",
+        "existing_loans",
+        "payment_history",
+        "debt_to_income"
+    ]
+}
